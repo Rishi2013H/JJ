@@ -1,0 +1,26 @@
+<html>
+<head>
+</head>
+<body>
+	<h2>JavaScript and its methods</h2>
+	<p>Today we are going to use methods that perform a specific action like: <b>join()</b>, which joins the strings and allows us to specify a delimiter (separator), and <b>pop()</b>, which is used to remove the last value or object from an array list. Arrays can be used to store multiple values, unlike a variable which can store only one value.</p>
+	
+	<p id="demo"></p>
+	<p id="demo1"></p>
+	<p id="demo2"></p>
+
+	<script>
+		var car = ["Lamborghini", "Audi", "BMW", "Scorpio", "Bugatti"];
+
+		
+		document.getElementById("demo").innerHTML = car.join("*");
+
+		
+		document.getElementById("demo1").innerHTML = car;
+
+		
+		car.pop();
+		document.getElementById("demo2").innerHTML = car;
+	</script>
+</body>
+</html>
